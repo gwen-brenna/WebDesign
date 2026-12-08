@@ -773,3 +773,261 @@ footer p {
     }
 
 }
+
+/* ==============================
+   SURVEY PAGE - FLEXBOX LAYOUT
+============================== */
+
+.survey-page {
+    padding: 65px 6%;
+}
+
+.survey-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 45px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   SURVEY FORM CONTAINER
+============================== */
+
+.survey-form-container {
+    flex: 2;
+    min-width: 0;
+    background-color: #fffdf8;
+    border: 1px solid var(--soft-pink);
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(77, 85, 70, 0.08);
+}
+
+.survey-form-container .decorative-line {
+    margin: 20px 0;
+}
+
+.form-note {
+    font-size: 0.85rem;
+    color: var(--olive);
+    background-color: var(--ivory);
+    border-left: 3px solid var(--dusty-rose);
+    padding: 12px 15px;
+}
+
+
+/* ==============================
+   SURVEY FORM COMPONENT
+============================== */
+
+.form-v2 {
+    margin-top: 30px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label,
+.radio-group legend {
+    display: block;
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    color: var(--olive);
+}
+
+.form-v2 input[type="text"],
+.form-v2 select,
+.form-v2 textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #9B7881;
+    border-radius: 5px;
+    background-color: var(--ivory);
+    color: var(--olive);
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.form-v2 textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-v2 input::placeholder,
+.form-v2 textarea::placeholder {
+    color: #726C64;
+}
+
+.form-v2 input:focus,
+.form-v2 select:focus,
+.form-v2 textarea:focus {
+    outline: 2px solid #80515D;
+    outline-offset: 2px;
+}
+
+
+/* ==============================
+   RADIO BUTTONS
+============================== */
+
+.radio-group {
+    border: none;
+    padding: 0;
+    margin: 0 0 25px;
+    min-width: 0;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    cursor: pointer;
+}
+
+.radio-option input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--olive);
+    cursor: pointer;
+}
+
+
+/* ==============================
+   SUBMIT BUTTON AND MESSAGE
+============================== */
+
+.survey-submit {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.survey-message {
+    margin: 0;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.survey-message:not(:empty) {
+    background-color: var(--sage);
+    color: #30382B;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+
+/* ==============================
+   SURVEY SIDE SECTION
+============================== */
+
+.survey-aside {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.survey-image {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 8px 8px 0 var(--soft-pink);
+}
+
+.survey-note {
+    background-color: var(--sage);
+    color: #30382B;
+    padding: 30px 25px;
+    border-radius: 8px;
+    margin-top: 35px;
+}
+
+.survey-note h2 {
+    font-size: 1.5rem;
+}
+
+.survey-note p {
+    font-size: 0.95rem;
+}
+
+.survey-note .flower-decoration {
+    color: var(--olive);
+    font-size: 35px;
+}
+
+.survey-note .signature {
+    color: #30382B;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.survey-aside .button {
+    margin-top: 25px;
+}
+
+
+/* ==============================
+   SURVEY PAGE - RESPONSIVENESS
+============================== */
+
+@media (max-width: 900px) {
+
+    .survey-layout {
+        gap: 25px;
+    }
+
+    .survey-form-container {
+        padding: 30px;
+    }
+
+    .survey-image {
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .survey-layout {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .survey-form-container,
+    .survey-aside {
+        width: 100%;
+    }
+
+    .survey-page {
+        padding: 45px 20px;
+    }
+
+    .survey-form-container {
+        padding: 25px;
+    }
+
+    .survey-image {
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .survey-form-container {
+        padding: 20px;
+    }
+
+    .survey-image {
+        height: 250px;
+    }
+
+}
