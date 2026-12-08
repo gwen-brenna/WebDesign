@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Share your favorite flowers and explore your appreciation for nature through the Botanical Journal flower survey.">
+
+    <title>Botanical Journal | Survey</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" href="images/flower-logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Princess+Sofia&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+
+        <a class="brand" href="index.html">
+            <img src="images/flower-logo.png" alt="">
+            <span>Botanical Journal</span>
+        </a>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="flowers.html">Flowers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="survey.html" aria-current="page">Survey</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- PAGE INTRODUCTION -->
+
+    <header class="page-header">
+
+        <p class="eyebrow">Let's grow together</p>
+
+        <h1>Every Flower Has a Story</h1>
+
+        <p>
+            I'd love to learn a little about your favorite
+            flowers and what makes them special to you.
+        </p>
+
+    </header>
+
+    <main>
+
+        <section class="survey-page">
+
+            <div class="survey-layout">
+
+                <!-- FLOWER SURVEY FORM -->
+
+                <div class="survey-form-container">
+
+                    <h2>The Flower Survey</h2>
+
+                    <div class="decorative-line"></div>
+
+                    <p>
+                        A few little questions about your botanical favorites.
+                    </p>
+
+                    <p class="form-note">
+                        This is a demonstration survey.
+                        Your answers are not collected or stored.
+                        Fields marked with an asterisk are required.
+                    </p>
+
+                    <form class="form-v2" id="flower-survey">
+
+                        <!-- NAME -->
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Your name (optional)
+                            </label>
+
+                            <input type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your name">
+
+                        </div>
+
+                        <!-- FAVORITE FLOWER -->
+
+                        <div class="form-group">
+
+                            <label for="favorite-flower">
+                                What's your favorite flower? *
+                            </label>
+
+                            <input type="text"
+                                id="favorite-flower"
+                                name="favorite-flower"
+                                placeholder="e.g. Lavender"
+                                required>
+
+                        </div>
+
+                        <!-- DROPDOWN MENU -->
+
+                        <div class="form-group">
+
+                            <label for="collection-favorite">
+                                Which flower from the collection is your favorite? *
+                            </label>
+
+                            <select id="collection-favorite"
+                                name="collection-favorite"
+                                required>
+
+                                <option value="" disabled selected>
+                                    Select a flower
+                                </option>
+
+                                <option value="lotus">Lotus</option>
+                                <option value="iris">Iris</option>
+                                <option value="tulip">Tulip</option>
+                                <option value="bitterroot">Bitterroot</option>
+                                <option value="dahlia">Dahlia</option>
+                                <option value="cornflower">Cornflower</option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- RADIO BUTTONS -->
+
+                        <fieldset class="radio-group">
+
+                            <legend>
+                                Which flower should I feature next?
+                            </legend>
+
+                            <label class="radio-option">
+
+                                <input type="radio"
+                                    name="next-flower"
+                                    value="rose">
+
+                                Rose
+
+                            </label>
+
+                            <label class="radio-option">
+
+                                <input type="radio"
+                                    name="next-flower"
+                                    value="daffodil">
+
+                                Daffodil
+
+                            </label>
+
+                            <label class="radio-option">
+
+                                <input type="radio"
+                                    name="next-flower"
+                                    value="snowdrop">
+
+                                Snowdrop
+
+                            </label>
+
+                        </fieldset>
+
+                        <!-- WRITTEN RESPONSE -->
+
+                        <div class="form-group">
+
+                            <label for="flower-story">
+                                What makes your favorite flower special to you?
+                                (optional)
+                            </label>
+
+                            <textarea
+                                id="flower-story"
+                                name="flower-story"
+                                rows="5"
+                                placeholder="Share your thoughts, memories, or reasons here..."></textarea>
+
+                        </div>
+
+                        <!-- SUBMIT BUTTON -->
+
+                        <button class="button survey-submit" type="submit">
+                            Submit My Answers
+                        </button>
+
+                        <!-- CONFIRMATION MESSAGE -->
+
+                        <p id="survey-message"
+                            class="survey-message"
+                            role="status"></p>
+
+                    </form>
+
+                </div>
+
+                <!-- DECORATIVE SIDE SECTION -->
+
+                <aside class="survey-aside">
+
+                    <img class="survey-image"
+                        src="images/dahlia_gallery.jpg"
+                        alt="A closer look at a dahlia flower">
+
+                    <div class="survey-note">
+
+                        <span class="flower-decoration"
+                            aria-hidden="true">❀</span>
+
+                        <h2>A Little Note</h2>
+
+                        <p>
+                            Flowers can remind us of a person,
+                            a place, a memory, or simply
+                            something beautiful.
+                        </p>
+
+                        <p>
+                            I hope Botanical Journal inspires
+                            you to find a little more beauty
+                            in the world around you.
+                        </p>
+
+                        <p class="signature">
+                            Thank you for being here. ♡
+                        </p>
+
+                    </div>
+
+                    <a class="button" href="flowers.html">
+                        Revisit the Collection
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Botanical Journal</h2>
+
+        <p class="footer-tagline">
+            An appreciation for nature and all that blooms.
+        </p>
+
+        <p>&copy; 2026 Botanical Journal. All rights reserved.</p>
+
+    </footer>
+
+    <!-- SURVEY CONFIRMATION -->
+
+    <script>
+
+        const survey = document.getElementById("flower-survey");
+        const message = document.getElementById("survey-message");
+
+        survey.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            message.textContent =
+                "Thank you for completing the survey! Your answers have not been saved or sent.";
+
+            survey.reset();
+
+        });
+
+    </script>
+
+</body>
+
+</html>
