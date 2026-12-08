@@ -3,79 +3,251 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>homepage ꩜</title>
+    <meta name="description" content="Discover the beauty, meanings, and symbolism behind flowers at Botanical Journal.">
+
+    <title>Botanical Journal | Home</title>
 
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" href="images/flower-logo.png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Princess+Sofia&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Princess+Sofia&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <img class="site-logo" src="images/flower-logo.png" alt="flower logo">
+    <!-- NAVIGATION -->
 
-    <nav>
+    <nav class="navbar">
+
+        <a class="brand" href="index.html">
+            <img src="images/flower-logo.png" alt="">
+            <span>Botanical Journal</span>
+        </a>
+
         <ul>
-            <li>
-                <a href="index.html">
-                    <img src="images/butterfly icon.png" alt="butterfly"> home
-                </a>
-            </li>
-
-            <li>
-                <a href="second-page.html">
-                    <img src="images/star icon.png" alt="star"> about
-                </a>
-            </li>
-
-            <li>
-                <a href="third-page.html">
-                    <img src="images/flower icon.png" alt="flower"> info
-                </a>
-            </li>
-            
-            <li>
-                <a href="gallery.html">
-                    <img src="images/snail icon.png" alt="gallery"> gallery
-                </a>
-            </li>
-
-
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="flowers.html">Flowers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="survey.html">Survey</a></li>
         </ul>
+
     </nav>
 
-    <header>
+    <!-- VIDEO HERO -->
 
-<h1> gwendalynn's flower selection ꩜ </h1> 
-<h2> welcome! here are a couple flowers that i've come to love! </h2>
-<img src="images/lotus.jpg" alt="lotus">
+    <header class="hero">
+
+        <video class="hero-video" id="hero-video"
+            muted loop playsinline
+            poster="images/lotus.jpg"
+            aria-hidden="true">
+
+            <source src="videos/wildflowers.mp4" type="video/mp4">
+
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="eyebrow">A little closer to nature</p>
+
+            <h1>Botanical Journal</h1>
+
+            <p class="hero-description">
+                Discover the beauty and meaning behind every petal.
+            </p>
+
+            <a class="button button-light" href="flowers.html">
+                Explore the Flowers
+            </a>
+
+        </div>
+
+        <button class="video-button" id="video-button" type="button">
+            Play video
+        </button>
 
     </header>
 
-<main>
+    <main>
 
-<h1> my top 5 flowers: </h1>
-    
-<h2> lotus </h2>
-<h2> iris </h2>
-<h2> tulip </h2>
-<h2> bitterroot </h2>
-<h2> dahlias </h2>
+        <!-- WELCOME SECTION -->
 
-<h1> i have an incredibly large heart for nature and its creations. i especially love the way each flower was given its own unique meaning and symbolism. thanks so much for checking out my page! </h1>
+        <section class="welcome-section">
 
-<h2> click on the "about" link to learn more about me!</h2>
-   
-</main>
+            <p class="eyebrow">The beauty of blooming</p>
 
-<footer>
-    <p>&copy; 2026 Gwen's Page. All rights reserved.</p>
-</footer> 
+            <h2>Welcome to my botanical corner.</h2>
+
+            <div class="decorative-line"></div>
+
+            <p>
+                I've always had an appreciation for nature and its
+                creations, especially the unique meanings and symbolism
+                behind each flower. Botanical Journal is a little
+                collection of the flowers I've come to love, and a place
+                to discover the beauty in nature's smallest details.
+            </p>
+
+        </section>
+
+        <!-- FEATURED FLOWERS -->
+
+        <section class="featured-section">
+
+            <p class="eyebrow">Discover something in bloom</p>
+
+            <h2>A Few Favorites</h2>
+
+            <div class="flower-card-group">
+
+                <article class="flower-card">
+
+                    <img src="images/lotus.jpg" alt="Lotus flower">
+
+                    <div class="card-content">
+
+                        <h3>Lotus</h3>
+
+                        <p class="flower-meaning">
+                            Purity &amp; transformation
+                        </p>
+
+                        <p>
+                            Emerging beautifully from muddy waters,
+                            the lotus symbolizes growth and new beginnings.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="flower-card">
+
+                    <img src="images/iris.jpg" alt="Iris flower">
+
+                    <div class="card-content">
+
+                        <h3>Iris</h3>
+
+                        <p class="flower-meaning">
+                            Hope &amp; wisdom
+                        </p>
+
+                        <p>
+                            Known for its delicate petals and beautiful
+                            colors, the iris represents faith and hope.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="flower-card">
+
+                    <img src="images/tulips.jpg" alt="Tulip flowers">
+
+                    <div class="card-content">
+
+                        <h3>Tulip</h3>
+
+                        <p class="flower-meaning">
+                            Love &amp; renewal
+                        </p>
+
+                        <p>
+                            A timeless spring flower that represents
+                            affection, romance, and fresh beginnings.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <a class="button" href="flowers.html">
+                Discover All Flowers
+            </a>
+
+        </section>
+
+        <!-- SURVEY INVITATION -->
+
+        <section class="survey-section">
+
+            <span class="flower-decoration" aria-hidden="true">❀</span>
+
+            <h2>What's your favorite flower?</h2>
+
+            <p>
+                Every flower has a story. Share your favorites
+                and help inspire what blooms next in Botanical Journal.
+            </p>
+
+            <a class="button" href="survey.html">
+                Take the Survey
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h2>Botanical Journal</h2>
+
+        <p class="footer-tagline">
+            An appreciation for nature and all that blooms.
+        </p>
+
+        <p>&copy; 2026 Botanical Journal. All rights reserved.</p>
+
+    </footer>
+
+    <!-- VIDEO PLAY AND PAUSE -->
+
+    <script>
+
+        const video = document.getElementById("hero-video");
+        const videoButton = document.getElementById("video-button");
+
+        video.addEventListener("play", function () {
+            videoButton.textContent = "Pause video";
+        });
+
+        video.addEventListener("pause", function () {
+            videoButton.textContent = "Play video";
+        });
+
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            video.play().catch(function () {
+                videoButton.textContent = "Play video";
+            });
+        }
+
+        videoButton.addEventListener("click", function () {
+
+            if (video.paused) {
+                video.play().catch(function () {
+                    videoButton.textContent = "Play video";
+                });
+            } else {
+                video.pause();
+            }
+
+        });
+
+    </script>
 
 </body>
 
