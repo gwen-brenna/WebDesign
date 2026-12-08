@@ -619,3 +619,157 @@ footer p {
     }
 
 }
+
+/* ==============================
+   ABOUT PAGE - FLEXBOX LAYOUT
+============================== */
+
+.about-intro,
+.favorite-section {
+    padding: 75px 6%;
+}
+
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 8px 8px 0 var(--soft-pink);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-text .eyebrow {
+    color: #80515D;
+}
+
+.about-text .decorative-line {
+    margin: 20px 0 25px;
+}
+
+.about-text p {
+    line-height: 1.8;
+}
+
+.signature {
+    font-family: "Princess Sofia", cursive;
+    font-size: 1.8rem;
+    color: #80515D;
+    margin-top: 25px;
+}
+
+
+/* ==============================
+   WEBSITE PURPOSE SECTION
+============================== */
+
+.purpose-section {
+    background-color: var(--sage);
+    color: #30382B;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+.purpose-section p {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.purpose-section .decorative-line {
+    background-color: var(--olive);
+}
+
+.purpose-section p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   FAVORITE FLOWER SECTION
+============================== */
+
+.favorite-section .about-image img {
+    box-shadow: 8px 8px 0 var(--sage);
+}
+
+.favorite-section .button {
+    margin-top: 10px;
+}
+
+
+/* ==============================
+   ABOUT PAGE - RESPONSIVENESS
+============================== */
+
+@media (max-width: 900px) {
+
+    .about-layout {
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .about-layout {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .about-intro,
+    .favorite-section,
+    .purpose-section {
+        padding: 45px 25px;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text .decorative-line {
+        margin: 20px auto 25px;
+    }
+
+    .favorite-section .about-image {
+        order: -1;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .about-image img {
+        height: 280px;
+    }
+
+}
