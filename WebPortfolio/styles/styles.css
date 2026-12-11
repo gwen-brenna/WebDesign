@@ -1,0 +1,1033 @@
+
+/* ==============================
+   COLOR PALETTE
+============================== */
+
+:root {
+    --ivory: #FBF6ED;
+    --soft-pink: #E8CDD0;
+    --dusty-rose: #B68D96;
+    --sage: #A4B098;
+    --olive: #4D5546;
+}
+
+
+/* ==============================
+   GENERAL STYLING
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--ivory);
+    color: var(--olive);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: "Merriweather", serif;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0 0 20px;
+}
+
+h3 {
+    font-size: 1.4rem;
+    margin: 0 0 10px;
+}
+
+p {
+    margin: 0 0 20px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #80515D;
+    outline-offset: 4px;
+}
+
+
+/* ==============================
+   NAVIGATION - FLEXBOX
+============================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 6%;
+    background-color: var(--ivory);
+    border-bottom: 1px solid var(--dusty-rose);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Merriweather", serif;
+    font-size: 1.3rem;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar li a {
+    padding: 6px 0;
+    transition: color 0.3s;
+}
+
+.navbar li a:hover {
+    color: #80515D;
+}
+
+.navbar a[aria-current="page"] {
+    border-bottom: 2px solid var(--dusty-rose);
+}
+
+
+/* ==============================
+   REUSABLE BUTTONS
+============================== */
+
+.button {
+    display: inline-block;
+    background-color: var(--olive);
+    color: var(--ivory);
+    padding: 12px 26px;
+    border: 1px solid var(--olive);
+    border-radius: 4px;
+    font-size: 0.95rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.button:hover {
+    background-color: var(--ivory);
+    color: var(--olive);
+}
+
+.button-light {
+    background-color: var(--ivory);
+    color: var(--olive);
+    border-color: var(--ivory);
+}
+
+.button-light:hover {
+    background-color: var(--olive);
+    color: var(--ivory);
+}
+
+
+/* ==============================
+   VIDEO HERO
+============================== */
+
+.hero {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-image: url("../images/lotus.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(20, 30, 20, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    color: var(--ivory);
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    margin: 15px 0;
+}
+
+.hero-description {
+    font-family: "Merriweather", serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.video-button {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    z-index: 2;
+    background-color: rgba(20, 30, 20, 0.85);
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   WELCOME SECTION
+============================== */
+
+.welcome-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.welcome-section p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.decorative-line {
+    width: 65px;
+    height: 2px;
+    background-color: var(--dusty-rose);
+    margin: 25px auto;
+}
+
+
+/* ==============================
+   FEATURED FLOWERS - CSS GRID
+============================== */
+
+.featured-section {
+    background-color: var(--soft-pink);
+    padding: 65px 6%;
+    text-align: center;
+}
+
+.flower-card-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.flower-card {
+    background-color: var(--ivory);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(77, 85, 70, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.flower-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(77, 85, 70, 0.18);
+}
+
+.flower-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+}
+
+.flower-meaning {
+    font-family: "Merriweather", serif;
+    font-style: italic;
+    color: #80515D;
+}
+
+
+/* ==============================
+   SURVEY INVITATION
+============================== */
+
+.survey-section {
+    text-align: center;
+    padding: 70px 25px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.flower-decoration {
+    display: block;
+    font-size: 45px;
+    color: var(--dusty-rose);
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background-color: var(--olive);
+    color: var(--ivory);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.footer-tagline {
+    font-style: italic;
+}
+
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .flower-card-group {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 600px) {
+
+    .navbar ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+        font-size: 0.9rem;
+    }
+
+    .brand {
+        font-size: 1.1rem;
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .flower-card-group {
+        grid-template-columns: 1fr;
+    }
+
+    .flower-card img {
+        height: 250px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .welcome-section,
+    .featured-section,
+    .survey-section {
+        padding: 45px 20px;
+    }
+
+}
+
+
+/* ==============================
+   REDUCED MOTION ACCESSIBILITY
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        transition: none !important;
+    }
+
+    .flower-card:hover {
+        transform: none;
+    }
+
+}
+
+/* ==============================
+   SHARED PAGE HEADER
+============================== */
+
+.page-header {
+    background-color: var(--soft-pink);
+    text-align: center;
+    padding: 65px 25px;
+}
+
+.page-header h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 15px 0 20px;
+}
+
+.page-header p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ==============================
+   FLOWER COLLECTION
+============================== */
+
+.flower-collection {
+    padding: 65px 6%;
+}
+
+.flower-collection > h2 {
+    text-align: center;
+}
+
+.flower-collection .flower-card {
+    border: 1px solid var(--soft-pink);
+    background-color: #fffdf8;
+}
+
+.flower-collection .card-content {
+    text-align: left;
+}
+
+.flower-collection .flower-meaning {
+    min-height: 50px;
+}
+
+.flower-facts {
+    padding-left: 20px;
+    margin: 15px 0 0;
+    font-size: 0.9rem;
+}
+
+.flower-facts li {
+    margin-bottom: 10px;
+}
+
+.flower-facts li::marker {
+    color: #80515D;
+}
+
+
+/* ==============================
+   BOTANICAL GALLERY - CSS GRID
+============================== */
+
+.gallery-section {
+    background-color: var(--sage);
+    padding: 65px 6%;
+    text-align: center;
+    color: #30382B;
+}
+
+.gallery-section > p {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.gallery-grid figure {
+    margin: 0;
+    background-color: var(--ivory);
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(77, 85, 70, 0.1);
+    transition: transform 0.3s;
+}
+
+.gallery-grid figure:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.gallery-grid figcaption {
+    font-family: "Merriweather", serif;
+    font-style: italic;
+    padding: 12px 5px 5px;
+    color: var(--olive);
+}
+
+
+/* ==============================
+   REFERENCES
+============================== */
+
+.references-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 65px 25px;
+    text-align: center;
+}
+
+.reference-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 0;
+}
+
+.reference-links a {
+    color: #80515D;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.reference-links a:hover {
+    color: var(--olive);
+}
+
+
+/* ==============================
+   FLOWERS PAGE - RESPONSIVENESS
+============================== */
+
+@media (max-width: 900px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .page-header,
+    .flower-collection,
+    .gallery-section,
+    .references-section {
+        padding: 45px 20px;
+    }
+
+    .gallery-grid {
+        gap: 15px;
+    }
+
+    .gallery-grid figure {
+        padding: 6px;
+    }
+
+    .gallery-grid figcaption {
+        font-size: 0.85rem;
+    }
+
+    .flower-collection .flower-meaning {
+        min-height: auto;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-grid figure:hover {
+        transform: none;
+    }
+
+}
+
+/* ==============================
+   ABOUT PAGE - FLEXBOX LAYOUT
+============================== */
+
+.about-intro,
+.favorite-section {
+    padding: 75px 6%;
+}
+
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 8px 8px 0 var(--soft-pink);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-text .eyebrow {
+    color: #80515D;
+}
+
+.about-text .decorative-line {
+    margin: 20px 0 25px;
+}
+
+.about-text p {
+    line-height: 1.8;
+}
+
+.signature {
+    font-family: "Princess Sofia", cursive;
+    font-size: 1.8rem;
+    color: #80515D;
+    margin-top: 25px;
+}
+
+
+/* ==============================
+   WEBSITE PURPOSE SECTION
+============================== */
+
+.purpose-section {
+    background-color: var(--sage);
+    color: #30382B;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+.purpose-section p {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.purpose-section .decorative-line {
+    background-color: var(--olive);
+}
+
+.purpose-section p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==============================
+   FAVORITE FLOWER SECTION
+============================== */
+
+.favorite-section .about-image img {
+    box-shadow: 8px 8px 0 var(--sage);
+}
+
+.favorite-section .button {
+    margin-top: 10px;
+}
+
+
+/* ==============================
+   ABOUT PAGE - RESPONSIVENESS
+============================== */
+
+@media (max-width: 900px) {
+
+    .about-layout {
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .about-layout {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .about-intro,
+    .favorite-section,
+    .purpose-section {
+        padding: 45px 25px;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text .decorative-line {
+        margin: 20px auto 25px;
+    }
+
+    .favorite-section .about-image {
+        order: -1;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .about-image img {
+        height: 280px;
+    }
+
+}
+
+/* ==============================
+   SURVEY PAGE - FLEXBOX LAYOUT
+============================== */
+
+.survey-page {
+    padding: 65px 6%;
+}
+
+.survey-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 45px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* ==============================
+   SURVEY FORM CONTAINER
+============================== */
+
+.survey-form-container {
+    flex: 2;
+    min-width: 0;
+    background-color: #fffdf8;
+    border: 1px solid var(--soft-pink);
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(77, 85, 70, 0.08);
+}
+
+.survey-form-container .decorative-line {
+    margin: 20px 0;
+}
+
+.form-note {
+    font-size: 0.85rem;
+    color: var(--olive);
+    background-color: var(--ivory);
+    border-left: 3px solid var(--dusty-rose);
+    padding: 12px 15px;
+}
+
+
+/* ==============================
+   SURVEY FORM COMPONENT
+============================== */
+
+.form-v2 {
+    margin-top: 30px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label,
+.radio-group legend {
+    display: block;
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+    color: var(--olive);
+}
+
+.form-v2 input[type="text"],
+.form-v2 select,
+.form-v2 textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #9B7881;
+    border-radius: 5px;
+    background-color: var(--ivory);
+    color: var(--olive);
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.form-v2 textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-v2 input::placeholder,
+.form-v2 textarea::placeholder {
+    color: #726C64;
+}
+
+.form-v2 input:focus,
+.form-v2 select:focus,
+.form-v2 textarea:focus {
+    outline: 2px solid #80515D;
+    outline-offset: 2px;
+}
+
+
+/* ==============================
+   RADIO BUTTONS
+============================== */
+
+.radio-group {
+    border: none;
+    padding: 0;
+    margin: 0 0 25px;
+    min-width: 0;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    cursor: pointer;
+}
+
+.radio-option input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--olive);
+    cursor: pointer;
+}
+
+
+/* ==============================
+   SUBMIT BUTTON AND MESSAGE
+============================== */
+
+.survey-submit {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.survey-message {
+    margin: 0;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.survey-message:not(:empty) {
+    background-color: var(--sage);
+    color: #30382B;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+
+/* ==============================
+   SURVEY SIDE SECTION
+============================== */
+
+.survey-aside {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.survey-image {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 8px 8px 0 var(--soft-pink);
+}
+
+.survey-note {
+    background-color: var(--sage);
+    color: #30382B;
+    padding: 30px 25px;
+    border-radius: 8px;
+    margin-top: 35px;
+}
+
+.survey-note h2 {
+    font-size: 1.5rem;
+}
+
+.survey-note p {
+    font-size: 0.95rem;
+}
+
+.survey-note .flower-decoration {
+    color: var(--olive);
+    font-size: 35px;
+}
+
+.survey-note .signature {
+    color: #30382B;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+.survey-aside .button {
+    margin-top: 25px;
+}
+
+
+/* ==============================
+   SURVEY PAGE - RESPONSIVENESS
+============================== */
+
+@media (max-width: 900px) {
+
+    .survey-layout {
+        gap: 25px;
+    }
+
+    .survey-form-container {
+        padding: 30px;
+    }
+
+    .survey-image {
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .survey-layout {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .survey-form-container,
+    .survey-aside {
+        width: 100%;
+    }
+
+    .survey-page {
+        padding: 45px 20px;
+    }
+
+    .survey-form-container {
+        padding: 25px;
+    }
+
+    .survey-image {
+        height: 300px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .survey-form-container {
+        padding: 20px;
+    }
+
+    .survey-image {
+        height: 250px;
+    }
+
+}
